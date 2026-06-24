@@ -1,0 +1,9 @@
+payload:
+  - DOMAIN-SUFFIX,3gppnetwork.org
+  - DOMAIN,crl.t-mobile.com
+  - DOMAIN,eas3.msg.t-mobile.com
+  - DOMAIN,mascns.t-mobile.com
+  - DOMAIN,ns.sipgeo.t-mobile.com
+  - IP-CIDR,208.54.0.0/16,no-resolve
+  - IP-CIDR,66.94.0.0/19,no-resolve
+
