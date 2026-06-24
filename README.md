@@ -2,24 +2,32 @@
 
 Rules for routing T-Mobile MVNO Wi-Fi Calling IMS/ePDG traffic through a US policy group while keeping selected IMS/ePDG DNS answers real instead of fake IPs.
 
-## Mihomo / Clash rule-provider
+## Rule list
 
-Rule set URL:
+Main `.list` URL:
 
 ```text
-https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rules/tmobile-wifi-calling.yaml
+https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list
 ```
 
-Add this to your config and replace `pigxyz/tmobile-wifi-calling-rules` with this repository path:
+The main file follows the common iOS rule-list style used by projects such as `blackmatrix7/ios_rule_script`:
+
+```text
+rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list
+```
+
+## Mihomo / Clash rule-provider
+
+Mihomo supports text-format rule providers. Add this to your config:
 
 ```yaml
 rule-providers:
   tmobile-wifi-calling:
     type: http
     behavior: classical
-    format: yaml
-    url: "https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rules/tmobile-wifi-calling.yaml"
-    path: ./ruleset/tmobile-wifi-calling.yaml
+    format: text
+    url: "https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list"
+    path: ./ruleset/tmobile-wifi-calling.list
     interval: 86400
 
 rules:
@@ -49,7 +57,6 @@ For Surge-compatible clients, see `snippets/surge.conf`.
 
 ## Notes
 
-- The rule-provider payload intentionally does not include `Huan US`, `DIRECT`, or any other policy name. The policy is selected by the consuming `RULE-SET` line.
+- The `.list` file intentionally does not include `Huan US`, `DIRECT`, or any other policy name. The policy is selected by the consuming rule-set line.
 - `always-real-ip` is a DNS option, not a rule-provider rule. Keep it in the DNS/general config surface of clients that support it.
 - `ultramobile.com` is not included because the original rule was disabled.
-

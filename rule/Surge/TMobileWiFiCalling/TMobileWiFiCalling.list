@@ -1,0 +1,16 @@
+# NAME: TMobileWiFiCalling
+# AUTHOR: pigxyz
+# REPO: https://github.com/pigxyz/tmobile-wifi-calling-rules
+# UPDATED: 2026-06-24 09:40:21
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 1
+# IP-CIDR: 2
+# TOTAL: 7
+DOMAIN-SUFFIX,3gppnetwork.org
+DOMAIN,crl.t-mobile.com
+DOMAIN,eas3.msg.t-mobile.com
+DOMAIN,mascns.t-mobile.com
+DOMAIN,ns.sipgeo.t-mobile.com
+IP-CIDR,208.54.0.0/16,no-resolve
+IP-CIDR,66.94.0.0/19,no-resolve
+

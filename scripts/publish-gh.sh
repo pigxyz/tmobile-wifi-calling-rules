@@ -10,9 +10,10 @@ fi
 
 owner="$(gh api user --jq '.login')"
 remote_url="https://github.com/${owner}/${repo}.git"
-raw_url="https://raw.githubusercontent.com/${owner}/${repo}/main/rules/tmobile-wifi-calling.yaml"
+raw_url="https://raw.githubusercontent.com/${owner}/${repo}/main/rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list"
 
 perl -0pi -e "s#https://raw\\.githubusercontent\\.com/OWNER/REPO/main/rules/tmobile-wifi-calling\\.yaml#${raw_url}#g; s#OWNER/REPO#${owner}/${repo}#g" README.md snippets/mihomo-rule-provider.yaml
+perl -0pi -e "s#https://raw\\.githubusercontent\\.com/[^/]+/[^/]+/main/rules/tmobile-wifi-calling\\.yaml#${raw_url}#g; s#https://raw\\.githubusercontent\\.com/[^/]+/[^/]+/main/rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling\\.list#${raw_url}#g" README.md snippets/mihomo-rule-provider.yaml
 
 if ! gh repo view "${owner}/${repo}" >/dev/null 2>&1; then
   gh repo create "${owner}/${repo}" --public --source=. --remote=origin --description "T-Mobile / Ultra / Tello / Helium Wi-Fi Calling rules for Mihomo and Surge-compatible clients"
@@ -32,4 +33,3 @@ echo
 echo "Published:"
 echo "  repo: https://github.com/${owner}/${repo}"
 echo "  raw:  ${raw_url}"
-

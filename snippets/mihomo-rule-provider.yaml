@@ -2,11 +2,10 @@ rule-providers:
   tmobile-wifi-calling:
     type: http
     behavior: classical
-    format: yaml
-    url: "https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rules/tmobile-wifi-calling.yaml"
-    path: ./ruleset/tmobile-wifi-calling.yaml
+    format: text
+    url: "https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list"
+    path: ./ruleset/tmobile-wifi-calling.list
     interval: 86400
 
 rules:
   - RULE-SET,tmobile-wifi-calling,Huan US
-
