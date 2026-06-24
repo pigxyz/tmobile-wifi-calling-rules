@@ -3,7 +3,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/OWNER/REPO/main/rules/tmobile-wifi-calling.yaml"
+    url: "https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rules/tmobile-wifi-calling.yaml"
     path: ./ruleset/tmobile-wifi-calling.yaml
     interval: 86400
 

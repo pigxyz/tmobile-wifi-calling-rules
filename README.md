@@ -7,10 +7,10 @@ Rules for routing T-Mobile MVNO Wi-Fi Calling IMS/ePDG traffic through a US poli
 Rule set URL:
 
 ```text
-https://raw.githubusercontent.com/OWNER/REPO/main/rules/tmobile-wifi-calling.yaml
+https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rules/tmobile-wifi-calling.yaml
 ```
 
-Add this to your config and replace `OWNER/REPO` with this repository path:
+Add this to your config and replace `pigxyz/tmobile-wifi-calling-rules` with this repository path:
 
 ```yaml
 rule-providers:
@@ -18,7 +18,7 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/OWNER/REPO/main/rules/tmobile-wifi-calling.yaml"
+    url: "https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rules/tmobile-wifi-calling.yaml"
     path: ./ruleset/tmobile-wifi-calling.yaml
     interval: 86400
 
