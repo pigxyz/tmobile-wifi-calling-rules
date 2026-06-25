@@ -1,19 +1,19 @@
-# T-Mobile / Ultra / Tello / Helium Wi-Fi Calling Rules
+# Mobile Edge Rules
 
-Rules for routing T-Mobile MVNO Wi-Fi Calling IMS/ePDG traffic through a US policy group while keeping selected IMS/ePDG DNS answers real instead of fake IPs.
+Rules for routing selected mobile IMS/ePDG traffic through a US policy group while keeping selected DNS answers real instead of fake IPs.
 
 ## Rule list
 
 Main `.list` URL:
 
 ```text
-https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list
+https://raw.githubusercontent.com/pigxyz/mobile-edge-cache/main/rule/Surge/MobileEdge/MobileEdge.list
 ```
 
 The main file follows the common iOS rule-list style used by projects such as `blackmatrix7/ios_rule_script`:
 
 ```text
-rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list
+rule/Surge/MobileEdge/MobileEdge.list
 ```
 
 ## Mihomo / Clash rule-provider
@@ -22,16 +22,16 @@ Mihomo supports text-format rule providers. Add this to your config:
 
 ```yaml
 rule-providers:
-  tmobile-wifi-calling:
+  mobile-edge:
     type: http
     behavior: classical
     format: text
-    url: "https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list"
-    path: ./ruleset/tmobile-wifi-calling.list
+    url: "https://raw.githubusercontent.com/pigxyz/mobile-edge-cache/main/rule/Surge/MobileEdge/MobileEdge.list"
+    path: ./ruleset/mobile-edge.list
     interval: 86400
 
 rules:
-  - RULE-SET,tmobile-wifi-calling,Huan US
+  - RULE-SET,mobile-edge,Huan US
 ```
 
 Replace `Huan US` with the exact policy group name in your own config if needed.

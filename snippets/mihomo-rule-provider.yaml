@@ -1,11 +1,11 @@
 rule-providers:
-  tmobile-wifi-calling:
+  mobile-edge:
     type: http
     behavior: classical
     format: text
-    url: "https://raw.githubusercontent.com/pigxyz/tmobile-wifi-calling-rules/main/rule/Surge/TMobileWiFiCalling/TMobileWiFiCalling.list"
-    path: ./ruleset/tmobile-wifi-calling.list
+    url: "https://raw.githubusercontent.com/pigxyz/mobile-edge-cache/main/rule/Surge/MobileEdge/MobileEdge.list"
+    path: ./ruleset/mobile-edge.list
     interval: 86400
 
 rules:
-  - RULE-SET,tmobile-wifi-calling,Huan US
+  - RULE-SET,mobile-edge,Huan US
