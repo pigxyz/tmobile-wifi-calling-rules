@@ -1,6 +1,6 @@
-# NAME: TMobileWiFiCalling
+# NAME: MobileEdge
 # AUTHOR: pigxyz
-# REPO: https://github.com/pigxyz/tmobile-wifi-calling-rules
+# REPO: https://github.com/pigxyz/mobile-edge-cache
 # UPDATED: 2026-06-24 09:40:21
 # DOMAIN: 4
 # DOMAIN-SUFFIX: 1
@@ -13,4 +13,3 @@ DOMAIN,mascns.t-mobile.com
 DOMAIN,ns.sipgeo.t-mobile.com
 IP-CIDR,208.54.0.0/16,no-resolve
 IP-CIDR,66.94.0.0/19,no-resolve
-
